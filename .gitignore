@@ -1,0 +1,33 @@
+# Ignore Visual Studio temporary files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build folders
+Debug/
+Release/
+x64/
+ipch/
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.obj
+*.ilk
+
+# Visual Studio cache
+*.VC.db
+*.VC.opendb
+
+# Auto-generated files
+*.tlog
+*.log
+*.cache
+*.pch
+
+# Other
+*.txt~
+*.tmp
